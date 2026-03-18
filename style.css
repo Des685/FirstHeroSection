@@ -1,0 +1,93 @@
+body{
+    background:fixed;
+    background-image:url(bk.png);
+}
+body{
+    background-image: url("bk.png");
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+}
+
+img{
+    width:40px;
+    height: 40px;;
+}
+
+.header{
+    display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 40px;
+}
+
+.header nav{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+img{
+    transform:scale(3)
+}
+
+
+.text{
+    color:black;
+    text-decoration:none;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 25px;
+}
+
+.text:hover{
+    transform: scale(1.1);
+    color:rgb(56, 56, 56)
+}
+
+.join-now-btn{
+    margin-top:-10px;
+    display:flex;
+    width:300px;
+    padding: 20px;
+    /* margin:0 auto; */
+    background:black;
+    border-radius:30px;
+    justify-content:center;
+   
+
+}
+
+.join-btn{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    text-decoration:none;
+    color:white;
+    font-size:25px;
+    
+}
+
+.join-now-btn:hover{
+    transform: scale(1.1);
+    background: darkgreen;
+}
+
+.content{
+    width:600px;
+    margin-top: 60px;
+    margin-left: 100px;
+    background-color: rgba(240, 248, 255, 0.107);
+    padding: 20px;
+    border-radius: 30px;
+
+}
+
+.content h1{
+    font-size: 100px;
+}
+.content p{
+    font-size: 25px;
+}
+
+.deer{
+    margin-left: 800px;
+    transform:scale(25);
+    -ms-transform-origin-y: 1;
+}
